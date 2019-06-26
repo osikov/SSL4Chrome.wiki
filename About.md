@@ -4,7 +4,7 @@ This chrome extension is designed to encrypt/decrypt text using openssl-friendly
 <br>
 **openssl enc -d -base64 -aes-256-cbc -k your_password**
 
-Sample sequence of actions under Linux:
+E.g. sample sequence of actions under Linux:
 - create file: text.txt
 - paste encrypted text there
 - run command: cat text.txt | openssl enc -d -base64 -aes-256-cbc -k your_password
