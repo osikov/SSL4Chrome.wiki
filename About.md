@@ -1,4 +1,5 @@
-This chrome extension is designed to encrypt/decrypt text using openssl friendly algorythm.
+This chrome extension is designed to encrypt/decrypt text using openssl friendly algorythm. It tries to detect selected text on page to process.
+
 You can decrypt easily using:
 **openssl enc -d -base64 -aes-256-cbc -k your_password**
 
