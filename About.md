@@ -9,4 +9,5 @@ Sample sequence of actions under Linux:
 - run command: cat text.txt | openssl enc -d -base64 -aes-256-cbc -k your_password
 
 * Supported hot-keys:
+
 **Ctrl+Enter**: encrypt or decrypt depending on content.
