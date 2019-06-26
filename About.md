@@ -1,6 +1,6 @@
 This chrome extension is designed to encrypt/decrypt text using openssl-friendly algorithm. It tries to detect selected text on page to process.
 
-* You can decrypt easily using:
+**You can decrypt text w/o extension using**:
 **openssl enc -d -base64 -aes-256-cbc -k your_password**
 
 Sample sequence of actions under Linux:
@@ -8,6 +8,5 @@ Sample sequence of actions under Linux:
 - paste encrypted text there
 - run command: cat text.txt | openssl enc -d -base64 -aes-256-cbc -k your_password
 
-* Supported hot-keys:
-
+**Supported hot-keys**:
 **Ctrl+Enter**: encrypt or decrypt depending on content.
